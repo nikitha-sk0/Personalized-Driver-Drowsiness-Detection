@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private participant data
+baseline/*
+logs/*
+results/*
+
+# Models pending permission review
+models/*.task
+models/*.keras
+
+# Sensitive configuration
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Backup files
+*backup*

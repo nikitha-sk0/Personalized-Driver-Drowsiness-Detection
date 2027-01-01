@@ -46,6 +46,31 @@ Conventional drowsiness detection approaches often use fixed thresholds. This pr
 - Visual Studio Code
 - Git and GitHub
 
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Participant Registration and Consent] --> B[Personalized Eye Calibration]
+    B --> C[Calibration Validation]
+    C --> D[Baseline Recording]
+    D --> E[Baseline Generation and Verification]
+
+    F[Live Webcam] --> G[OpenCV Frame Acquisition]
+    G --> H[MediaPipe Face Landmarks]
+    H --> I[Eye Aspect Ratio Calculation]
+    I --> J[Eight Eye-Blink Parameters]
+
+    E --> K[Personalized Deviation Analysis]
+    J --> K
+
+    K --> L[Recovery-Aware Decision Engine]
+    L --> M[Monitoring Status]
+    L --> N[Audio Alert]
+    L --> O[Session Logs]
+```
+
+
 ## Methodology
 
 1. Dataset inspection and preprocessing

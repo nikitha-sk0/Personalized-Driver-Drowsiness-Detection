@@ -82,6 +82,27 @@ flowchart TD
 7. Real-time deviation analysis
 8. Alert generation and system validation
 
+## Model Performance Analysis
+
+Custom CNN and MobileNetV3 were trained and compared for
+binary eye-state classification using the CEW dataset.
+
+| Model | Classification Performance | Selection |
+|---|---|---|
+| Custom CNN | Higher observed accuracy | Selected |
+| MobileNetV3 | Comparatively lower accuracy | Comparison model |
+
+### Custom CNN Training and Validation
+
+![CNN Training and Validation](assets/cnn_training.png)
+
+The training and validation curves demonstrate the learning
+performance of the Custom CNN. Epoch 9 was selected based
+on the lowest validation loss.
+
+These results represent eye-state classification performance,
+not overall driver drowsiness detection accuracy.
+
 ## Repository Structure
 
 - `src/` — Source code and development-stage scripts
